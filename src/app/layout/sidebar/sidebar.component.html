@@ -1,6 +1,6 @@
 <aside
   id="sidebar"
-  class="fixed hidden z-20 h-full top-0 left-0 pt-16 flex lg:flex flex-shrink-0 flex-col w-64 transition-width duration-75"
+  class="fixed hidden z-20 h-full top-0 left-0 pt-16 flex lg:flex shrink-0 flex-col w-64 transition-width duration-75"
   aria-label="Sidebar"
 >
   <div
@@ -39,8 +39,8 @@
           </li>
           <li>
             <a
-              href="#"
               class="text-base text-gray-900 font-normal rounded-lg flex items-center p-2 hover:bg-gray-100 group"
+              [routerLink]="'/home'"
             >
               <svg
                 class="w-6 h-6 text-gray-500 group-hover:text-gray-900 transition duration-75"
@@ -98,9 +98,8 @@
         </ul>
         <div class="space-y-2 pt-2">
           <a
-            href="#"
-            target="_blank"
             class="text-base text-gray-900 font-normal rounded-lg hover:bg-gray-100 group transition duration-75 flex items-center p-2"
+            [routerLink]="'/help'"
           >
             <svg
               class="w-6 h-6 text-gray-500 flex-shrink-0 group-hover:text-gray-900 transition duration-75"
